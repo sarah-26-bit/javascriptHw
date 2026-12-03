@@ -32,3 +32,19 @@ console.log(typeof emptyVal);
 console.log(typeof uniqueId);    
 console.log(typeof userObj);     
 
+// Task 5: Predict and run
+console.log("5" + 2);          
+console.log("5" - 2);          
+console.log(true + 1);         
+console.log(false == 0);       
+console.log(false === 0);      
+console.log(null == undefined);
+console.log(null === undefined);
+console.log([] == false);      
+console.log("" == 0);          
+console.log(" " == 0);         
+console.log(NaN == NaN);       
+console.log(typeof NaN);      
+console.log("10" > "2");       
+console.log(1 + "2" + 3);      
+console.log(1 + 2 + "3");   
